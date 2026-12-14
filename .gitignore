@@ -1,0 +1,24 @@
+# Secrets & databases
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+
+# Python / Backend
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+web/node_modules/
+node_modules/
+web/dist/
+dist/
+
+# Excluded per user request (web app only, no markdown docs)
+android/
+Docs/
+*.md
